@@ -24,3 +24,7 @@
   * 긁어온 kotlin-korea의 master 브랜치를 위에서 초기화 했던 master 브랜치와 병합합니다.
 
     ``$ git merge ktkr/master``
+
+  * 병합한 master 브랜치를 자신의 github 저장소에 올립니다.
+
+    ``$ git push origin master``
