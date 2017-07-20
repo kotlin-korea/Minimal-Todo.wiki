@@ -1,4 +1,3 @@
-# Remove the file from the repository
 ```
 git rm --cached .idea/
 
